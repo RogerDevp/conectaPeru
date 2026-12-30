@@ -1,0 +1,14 @@
+# Archivos temporales de QGIS
+*.qgz~
+*.qgs~
+*.gpkg-wal
+*.gpkg-shm
+*.aux.xml
+*.ovr
+
+# Archivos temporales de Office / LibreOffice y sistema operativo
+~$*.docx
+.~lock.*
+.DS_Store
+Thumbs.db
+desktop.ini

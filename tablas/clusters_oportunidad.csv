@@ -1,0 +1,66 @@
+rank,nombre,centro_ref,dep,prov,dist,centros,celdas_unicas,pob_est,qw_movistar,exp_verde,alerta_roja,dist_hub_km,hub_cercano,dist_mov_km,hub_mov,tipo_enlace,accion_rec,score_roi
+1,Marcara,Marcara,ANCASH,CARHUAZ,MARCARA,135,71,25078,87,48,0,16.7,Centenario,16.7,Centenario,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),99.0
+2,Cajamarca,Urubamba Sector Iii,CAJAMARCA,CAJAMARCA,CAJAMARCA,113,74,25668,104,2,7,2.3,Cajamarca,2.3,Cajamarca,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),99.4
+3,San Luis,Cochapampa,ANCASH,CARLOS FERMIN FITZCARRALD,SAN LUIS,156,65,13080,123,32,1,62.3,Centenario,62.3,Centenario,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),92.3
+4,Chuquis,Quiulacocha Alta,HUANUCO,DOS DE MAYO,CHUQUIS,150,61,12861,145,3,2,60.3,Huanuco,60.3,Huanuco,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),92.1
+5,San Vicente De Cañete,Belen,LIMA,CAÑETE,SAN VICENTE DE CAÑETE,86,63,28751,56,30,0,1.7,Imperial,45.3,Chincha Alta,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),98.0
+6,Huancaray,Chaccamarca,APURIMAC,ANDAHUAYLAS,HUANCARAY,118,63,19490,108,9,1,12.4,Andahuaylas,67.0,Abancay,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),97.5
+7,Aucallama,Pampa Libre,LIMA,HUARAL,AUCALLAMA,68,53,24013,39,29,0,2.3,Huaral,2.3,Huaral,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),95.5
+8,Churubamba,Acomayo,HUANUCO,HUANUCO,CHURUBAMBA,90,68,17094,79,11,0,14.3,Huanuco,14.3,Huanuco,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),94.8
+9,Caraz,Shocsha,ANCASH,HUAYLAS,CARAZ,95,55,14004,53,34,8,62.3,Centenario,62.3,Centenario,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),88.9
+10,Anta,Andabamba,HUANCAVELICA,ACOBAMBA,ANTA,102,54,12097,102,0,0,34.6,Huancavelica,34.6,Huancavelica,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),92.0
+11,Quilcas,Socchac,JUNIN,HUANCAYO,QUILCAS,54,36,23488,48,6,0,14.5,El Tambo,14.5,El Tambo,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),92.4
+12,Chota,Iraca Chica Barbaran,CAJAMARCA,CHOTA,CHOTA,85,74,15483,85,0,0,69.2,Cajamarca,69.2,Cajamarca,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),87.8
+13,Acobamba,Hualacsha,JUNIN,TARMA,ACOBAMBA,63,46,15996,19,44,0,12.5,Tarma,90.9,El Tambo,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,92.2
+14,La Arena,Las Malvinas,PIURA,PIURA,LA ARENA,32,28,23315,31,1,0,18.5,Coscombita,19.5,Castilla,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),88.1
+15,Chugay,Sarin,LA LIBERTAD,SANCHEZ CARRION,CHUGAY,79,61,11043,61,18,0,100.1,Cajamarca,100.1,Cajamarca,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),82.4
+16,Jaen,El Parral,CAJAMARCA,JAEN,JAEN,74,60,12290,63,8,3,9.8,Jaen,9.8,Jaen,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),92.6
+17,San Juan,Umbe,ANCASH,SIHUAS,SAN JUAN,88,42,8027,17,34,37,97.5,Centenario,97.5,Centenario,MICROONDAS_MEDIO,Torre Compartida 4G + Salto Microondas,82.2
+18,Quinua,Glorieta,AYACUCHO,HUAMANGA,QUINUA,74,43,11173,74,0,0,11.5,Ayacucho,11.5,Ayacucho,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),92.0
+19,Llaylla,Los Libertadores,JUNIN,SATIPO,LLAYLLA,62,48,13495,42,18,2,106.8,El Tambo,106.8,El Tambo,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),80.7
+20,Huariaca,Chagamarca,PASCO,PASCO,HUARIACA,73,41,9861,39,31,3,27.6,Cerro De Pasco,27.6,Cerro De Pasco,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),89.6
+21,Chalaco,Pego Pego,PIURA,MORROPON,CHALACO,72,54,10067,33,37,2,36.9,Chulucanas,88.6,Castilla,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),88.5
+22,Ilave,Pilcuyo,PUNO,EL COLLAO,ILAVE,75,56,8924,44,31,0,58.3,Puno,58.3,Puno,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),85.9
+23,Acoria,Mariscal Caceres,HUANCAVELICA,HUANCAVELICA,ACORIA,71,43,9021,67,4,0,25.2,Huancavelica,25.2,Huancavelica,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),89.3
+24,Vegueta,Cruz Blanca,LIMA,HUAURA,VEGUETA,47,37,14018,14,32,1,7.8,Huacho,7.8,Huacho,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,90.1
+25,Usquil,Ashasguida,LA LIBERTAD,OTUZCO,USQUIL,61,53,10023,33,21,7,75.3,Cajamarca,75.3,Cajamarca,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),83.0
+26,Sicuani,San Pedro,CUSCO,CANCHIS,SICUANI,64,32,9122,58,4,2,66.7,Yauri,99.7,San Sebastian,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),83.9
+27,Yacus,Yacus,HUANUCO,HUANUCO,YACUS,62,41,9003,26,35,1,27.4,Paucarbamba,27.9,Huanuco,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,88.1
+28,Omia,La Vuelta,AMAZONAS,RODRIGUEZ DE MENDOZA,OMIA,52,34,10993,27,23,2,56.8,Chachapoyas,56.8,Chachapoyas,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),84.3
+29,Tambo Grande,Locuto,PIURA,PIURA,TAMBO GRANDE,47,40,12087,47,0,0,32.5,Sullana,32.5,Sullana,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),86.7
+30,Condebamba,Las Gardenias,CAJAMARCA,CAJABAMBA,CONDEBAMBA,54,41,9316,52,2,0,54.7,Cajamarca,54.7,Cajamarca,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),84.1
+31,Salpo,Achupallar,LA LIBERTAD,OTUZCO,SALPO,56,48,8246,41,14,1,47.4,El Porvenir,47.4,El Porvenir,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),84.7
+32,Sondorillo,Sondor,PIURA,HUANCABAMBA,SONDORILLO,51,48,9491,47,4,0,81.7,Chulucanas,84.2,Jaen,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),80.7
+33,Huacaybamba,Huauyash,HUANUCO,HUACAYBAMBA,HUACAYBAMBA,61,29,6712,57,3,1,80.8,Centenario,80.8,Centenario,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),80.7
+34,Chinchero,Culebrachayoc,CUSCO,URUBAMBA,CHINCHERO,44,34,10969,32,12,0,20.7,Cusco,20.7,Cusco,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),87.2
+35,Tayabamba,Chapaco,LA LIBERTAD,PATAZ,TAYABAMBA,58,30,7034,42,8,8,132.4,Centenario,132.4,Centenario,FIBRA_O_SATELITE,Quick Win RF Movistar (CAR -> CG),74.7
+36,Santa Rosa,Santa Rosa,AYACUCHO,LA MAR,SANTA ROSA,48,42,9044,48,0,0,62.2,Huanta,75.0,Ayacucho,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),82.3
+37,Ponto,Huariamazga,ANCASH,HUARI,PONTO,56,28,6755,16,39,1,56.1,Centenario,56.1,Centenario,MICROONDAS_MEDIO,Torre Compartida 4G + Salto Microondas,83.0
+38,Huaccana,Cuchucusma,APURIMAC,CHINCHEROS,HUACCANA,50,32,8279,50,0,0,42.8,Andahuaylas,64.7,San Juan Bautista,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),84.5
+39,Cortegana,Chadin,CAJAMARCA,CELENDIN,CORTEGANA,53,40,7283,37,6,10,59.5,Chachapoyas,59.5,Chachapoyas,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),82.5
+40,Cascas,Pampa De San Isidro,LA LIBERTAD,GRAN CHIMU,CASCAS,43,27,9408,9,10,24,49.9,Cajamarca,49.9,Cajamarca,MICROONDAS_MEDIO,Nueva Macro 4G + Enlace Microondas,83.1
+41,San Ignacio,Puerto Chinchipe,CAJAMARCA,SAN IGNACIO,SAN IGNACIO,46,40,8587,42,3,1,59.4,Jaen,59.4,Jaen,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),82.1
+42,Parcoy,El Tambo,LA LIBERTAD,PATAZ,PARCOY,46,33,8441,44,2,0,137.4,Chao,144.2,Cajamarca,FIBRA_O_SATELITE,Quick Win RF Movistar (CAR -> CG),73.2
+43,Cutervo,Santo Domingo De La Capilla,CAJAMARCA,CUTERVO,CUTERVO,49,40,6869,38,7,4,63.0,Jaen,63.0,Jaen,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),81.3
+44,Juanjui,Algarrobo,SAN MARTIN,MARISCAL CACERES,JUANJUI,37,20,9613,33,1,3,79.8,Morales,80.0,Tarapoto,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),78.7
+45,Lonya Grande,Gultulla,AMAZONAS,UTCUBAMBA,LONYA GRANDE,48,31,6684,46,1,1,30.5,Bagua Grande,52.6,Jaen,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),84.7
+46,Sorochuco,El Guayao,CAJAMARCA,CELENDIN,SOROCHUCO,48,31,6655,12,25,11,41.0,Cajamarca,41.0,Cajamarca,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,83.5
+47,Caicay,Pumacchupan,CUSCO,PAUCARTAMBO,CAICAY,45,31,7003,43,2,0,22.1,San Jeronimo,27.6,San Sebastian,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),85.4
+48,Copallin,Morerilla,AMAZONAS,BAGUA,COPALLIN,45,31,6779,40,4,1,13.7,Bagua Grande,39.5,Jaen,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),86.2
+49,Incahuasi,Uyurpampa,LAMBAYEQUE,FERREÑAFE,INCAHUASI,47,33,5993,2,35,10,78.5,Jose Leonardo Ortiz,78.5,Jose Leonardo Ortiz,MICROONDAS_MEDIO,Torre Compartida 4G + Salto Microondas,78.7
+50,Lambayeque,Cartagena,LAMBAYEQUE,LAMBAYEQUE,LAMBAYEQUE,32,24,7558,27,5,0,7.6,Jose Leonardo Ortiz,7.6,Jose Leonardo Ortiz,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),84.9
+51,Quiquijana,Huchuymayo,CUSCO,QUISPICANCHI,QUIQUIJANA,32,24,7401,20,12,0,47.9,San Jeronimo,53.5,San Sebastian,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),80.3
+52,Santa Ana,Urpipata,CUSCO,LA CONVENCION,SANTA ANA,29,20,7734,23,6,0,85.1,Abancay,85.1,Abancay,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),75.5
+53,Pomata,Buenavista Chacachaca,PUNO,CHUCUITO,POMATA,41,29,4462,30,11,0,101.8,Puno,101.8,Puno,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),73.9
+54,Salcabamba,Limonal,HUANCAVELICA,TAYACAJA,SALCABAMBA,38,24,4973,38,0,0,49.7,Chilca,51.1,Huancayo,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),79.7
+55,Sapillica,La Areana (La Arena Blanca),PIURA,AYABACA,SAPILLICA,35,30,5557,10,22,3,41.1,Chulucanas,80.5,Sullana,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,80.5
+56,Rumisapa,Zapatero,SAN MARTIN,LAMAS,RUMISAPA,31,23,6338,19,12,0,18.8,Morales,21.5,Tarapoto,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),82.7
+57,Chiguata,Cerrito San Juan,AREQUIPA,AREQUIPA,CHIGUATA,24,16,7640,8,16,0,7.8,Mariano Melgar,7.8,Mariano Melgar,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,82.9
+58,Santiago De Chuco,Huayatan,LA LIBERTAD,SANTIAGO DE CHUCO,SANTIAGO DE CHUCO,34,32,4801,19,12,3,75.1,Chao,93.8,El Porvenir,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),75.9
+59,Quillo,San Roque,ANCASH,YUNGAY,QUILLO,31,25,4921,4,20,7,56.9,Centenario,56.9,Centenario,MICROONDAS_MEDIO,Torre Compartida 4G + Salto Microondas,77.4
+60,Chulucanas,Huasimal,PIURA,MORROPON,CHULUCANAS,23,22,6678,22,1,0,3.3,Chulucanas,52.6,Castilla,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),82.6
+61,Huancane,Ayrampuni,PUNO,HUANCANE,HUANCANE,34,23,3454,16,16,2,46.3,Juliaca,46.3,Juliaca,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),77.9
+62,Mara,Saccre,APURIMAC,COTABAMBAS,MARA,28,22,3803,24,2,2,64.6,Santiago,65.5,Wanchaq,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),74.8
+63,Carapo,Sarhua,AYACUCHO,HUANCA SANCOS,CARAPO,19,11,2547,16,3,0,63.2,San Juan Bautista,63.2,San Juan Bautista,MICROONDAS_MEDIO,Quick Win RF Movistar (CAR -> CG),70.7
+64,Pichirhua,Santa Ana,APURIMAC,ABANCAY,PICHIRHUA,15,7,1020,12,0,3,20.5,Abancay,20.5,Abancay,MICROONDAS_CORTO,Nueva Macro 4G + Enlace Microondas,70.3
+65,Chinchaypujio,Ccochahuasi,CUSCO,ANTA,CHINCHAYPUJIO,12,6,1714,11,1,0,30.7,Santiago,31.5,Cusco,MICROONDAS_CORTO,Quick Win RF Movistar (CAR -> CG),69.6
